@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-02-19 22:42:42</sys_created_on>
-            <sys_id>578ccd2fb00732107f44b4280d50d2c5</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>state</sys_name>
             <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">2bb9337ad00332107f444231882b0c43</sys_package>
@@ -30,7 +29,6 @@
             <sys_created_on>2026-02-19 22:42:42</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>138ccd2fb00732107f44b4280d50d2c5</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:42:42</sys_updated_on>
@@ -50,7 +48,6 @@
             <sys_created_on>2026-02-19 22:42:42</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>db8ccd2fb00732107f44b4280d50d2cc</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:42:42</sys_updated_on>
@@ -70,7 +67,6 @@
             <sys_created_on>2026-02-19 22:42:42</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>d38ccd2fb00732107f44b4280d50d2d4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:42:42</sys_updated_on>
@@ -90,7 +86,6 @@
             <sys_created_on>2026-02-19 22:42:42</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>db8ccd2fb00732107f44b4280d50d2db</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:42:42</sys_updated_on>
@@ -110,7 +105,6 @@
             <sys_created_on>2026-02-19 22:42:42</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>d38ccd2fb00732107f44b4280d50d2e3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:42:42</sys_updated_on>
@@ -130,7 +124,6 @@
             <sys_created_on>2026-02-19 22:42:42</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>db8ccd2fb00732107f44b4280d50d2ea</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:42:42</sys_updated_on>
@@ -150,11 +143,29 @@
             <sys_created_on>2026-02-19 22:42:42</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>d38ccd2fb00732107f44b4280d50d2f2</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:42:42</sys_updated_on>
             <value>3</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>state</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Open</label>
+            <language>en</language>
+            <name>x_cdltd_loaner_r_0_loaner_request</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 15:01:39</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 15:01:39</sys_updated_on>
+            <value>1</value>
         </sys_choice>
     </sys_choice>
 </record_update>

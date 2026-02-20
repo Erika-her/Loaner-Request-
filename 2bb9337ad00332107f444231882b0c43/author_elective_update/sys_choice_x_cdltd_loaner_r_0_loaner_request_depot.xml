@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-02-19 22:26:05</sys_created_on>
-            <sys_id>7fb8852bb00732107f44b4280d50d2d9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>depot</sys_name>
             <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">2bb9337ad00332107f444231882b0c43</sys_package>
@@ -30,7 +29,6 @@
             <sys_created_on>2026-02-19 22:26:05</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>3bb8852bb00732107f44b4280d50d2d9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:26:05</sys_updated_on>
@@ -50,7 +48,6 @@
             <sys_created_on>2026-02-19 22:26:05</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>3fb8852bb00732107f44b4280d50d2e1</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:26:05</sys_updated_on>
@@ -70,7 +67,6 @@
             <sys_created_on>2026-02-19 22:26:06</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>04c8852bb00732107f44b4280d50d2e9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:26:06</sys_updated_on>
@@ -90,7 +86,6 @@
             <sys_created_on>2026-02-19 22:26:06</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>c0c8852bb00732107f44b4280d50d2fd</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:26:06</sys_updated_on>
@@ -110,7 +105,6 @@
             <sys_created_on>2026-02-19 22:26:06</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>c8c8c52bb00732107f44b4280d50d204</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:26:06</sys_updated_on>
@@ -130,7 +124,6 @@
             <sys_created_on>2026-02-19 22:26:06</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>c0c8c52bb00732107f44b4280d50d20c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:26:06</sys_updated_on>
@@ -150,7 +143,6 @@
             <sys_created_on>2026-02-19 22:26:06</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>c8c8c52bb00732107f44b4280d50d213</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-02-19 22:26:06</sys_updated_on>

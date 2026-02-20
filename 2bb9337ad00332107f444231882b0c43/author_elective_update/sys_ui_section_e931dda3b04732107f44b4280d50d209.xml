@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Statistics" section_id="e931dda3b04732107f44b4280d50d209" sys_domain="global" table="x_cdltd_loaner_r_0_loaner_request" version="3" view="ESS">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>opened_at</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-19 23:03:04</sys_created_on>
+            <sys_id>2131dda3b04732107f44b4280d50d22e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-19 23:03:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sys_updated_on</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-19 23:03:04</sys_created_on>
+            <sys_id>a531dda3b04732107f44b4280d50d22e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-19 23:03:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>closed_at</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-19 23:03:04</sys_created_on>
+            <sys_id>2d31dda3b04732107f44b4280d50d22e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-19 23:03:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-19 23:03:04</sys_created_on>
+            <sys_id>a131dda3b04732107f44b4280d50d22f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-19 23:03:04</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>opened_by</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-19 23:03:04</sys_created_on>
+            <sys_id>2931dda3b04732107f44b4280d50d22f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-19 23:03:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sys_updated_by</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-19 23:03:04</sys_created_on>
+            <sys_id>ad31dda3b04732107f44b4280d50d22f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-19 23:03:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>closed_by</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-19 23:03:04</sys_created_on>
+            <sys_id>2531dda3b04732107f44b4280d50d230</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-19 23:03:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>active</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-19 23:03:04</sys_created_on>
+            <sys_id>a931dda3b04732107f44b4280d50d230</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-19 23:03:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Statistics</caption>
+            <header>false</header>
+            <name>x_cdltd_loaner_r_0_loaner_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-19 23:03:03</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e931dda3b04732107f44b4280d50d209</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_cdltd_loaner_r_0_loaner_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">2bb9337ad00332107f444231882b0c43</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Loaner Request">2bb9337ad00332107f444231882b0c43</sys_scope>
+            <sys_update_name>sys_ui_section_e931dda3b04732107f44b4280d50d209</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-19 23:03:03</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Self Service" name="ess">e693a143c43132107f4461fec86d30bd</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Request">2bb9337ad00332107f444231882b0c43</application>
+        <file_path/>
+        <instance_id>558ee05897c7329407d2fd81c153af9d</instance_id>
+        <instance_name>nowlearning-nlinst03787032-67ezv-0001</instance_name>
+        <name>sys_ui_section_e931dda3b04732107f44b4280d50d209</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Statistics" section_id="e931dda3b04732107f44b4280d50d209" sys_domain="global" table="x_cdltd_loaner_r_0_loaner_request" version="3" view="ESS"><sys_ui_element action="INSERT_OR_UPDATE"><element>opened_at</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-19 23:03:04</sys_created_on><sys_id>2131dda3b04732107f44b4280d50d22e</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-19 23:03:04</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>sys_updated_on</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-19 23:03:04</sys_created_on><sys_id>a531dda3b04732107f44b4280d50d22e</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-19 23:03:04</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>closed_at</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-19 23:03:04</sys_created_on><sys_id>2d31dda3b04732107f44b4280d50d22e</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-19 23:03:04</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-19 23:03:04</sys_created_on><sys_id>a131dda3b04732107f44b4280d50d22f</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-19 23:03:04</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>opened_by</element><position>4</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-19 23:03:04</sys_created_on><sys_id>2931dda3b04732107f44b4280d50d22f</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-19 23:03:04</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>sys_updated_by</element><position>5</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-19 23:03:04</sys_created_on><sys_id>ad31dda3b04732107f44b4280d50d22f</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-19 23:03:04</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>closed_by</element><position>6</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-19 23:03:04</sys_created_on><sys_id>2531dda3b04732107f44b4280d50d230</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-19 23:03:04</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>active</element><position>7</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-19 23:03:04</sys_created_on><sys_id>a931dda3b04732107f44b4280d50d230</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Statistics" display_value="Statistics" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="e693a143c43132107f4461fec86d30bd">e931dda3b04732107f44b4280d50d209</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-19 23:03:04</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Statistics</caption><header>false</header><name>x_cdltd_loaner_r_0_loaner_request</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-19 23:03:03</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>e931dda3b04732107f44b4280d50d209</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_cdltd_loaner_r_0_loaner_request</sys_name><sys_overrides/><sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">2bb9337ad00332107f444231882b0c43</sys_package><sys_policy/><sys_scope display_value="Loaner Request">2bb9337ad00332107f444231882b0c43</sys_scope><sys_update_name>sys_ui_section_e931dda3b04732107f44b4280d50d209</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-19 23:03:03</sys_updated_on><sys_user/><title>false</title><view display_value="Self Service" name="ess">e693a143c43132107f4461fec86d30bd</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>42961841</payload_hash>
+        <record_name>Loaner Request</record_name>
+        <reverted_from/>
+        <source>8ee77ca3b0c332107f44b4280d50d2e6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-19 23:03:04</sys_created_on>
+        <sys_id>ed31dda3b04732107f44b4280d50d232</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c782483240000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-19 23:03:04</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>6531dda34247321098cd3412c57e6f32</update_guid>
+        <update_guid_history>6531dda34247321098cd3412c57e6f32:42961841</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-19 23:11:54</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>221674dce9554b0ca87a86ed15aa8190</sys_id>
+        <sys_metadata>e931dda3b04732107f44b4280d50d209</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Statistics</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">2bb9337ad00332107f444231882b0c43</sys_package>
+        <sys_parent display_value="Loaner Request">375c773ed00332107f444231882b0c05</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">2bb9337ad00332107f444231882b0c43</sys_scope>
+        <sys_scope_delete display_value="">229f61b4647c405688d687c06e862f79</sys_scope_delete>
+        <sys_update_name>sys_ui_section_e931dda3b04732107f44b4280d50d209</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_e931dda3b04732107f44b4280d50d209">ed31dda3b04732107f44b4280d50d232</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-19 23:11:54</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
