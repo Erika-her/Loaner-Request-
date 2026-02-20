@@ -4,27 +4,27 @@
             <element>number</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-18 04:37:13</sys_created_on>
-            <sys_id>818ac44fd04332107f444231882b0c92</sys_id>
+            <sys_created_on>2026-02-20 02:00:09</sys_created_on>
+            <sys_id>ebb9f527b00b32107f44b4280d50d296</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">098ac44fd04332107f444231882b0c90</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-18 04:37:13</sys_updated_on>
+            <sys_updated_on>2026-02-20 02:00:09</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>assigned_to</element>
+            <element>requested_for</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-18 04:37:13</sys_created_on>
-            <sys_id>818ac44fd04332107f444231882b0c93</sys_id>
+            <sys_created_on>2026-02-20 02:00:09</sys_created_on>
+            <sys_id>2bb9f527b00b32107f44b4280d50d297</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">098ac44fd04332107f444231882b0c90</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-18 04:37:13</sys_updated_on>
+            <sys_updated_on>2026-02-20 02:00:09</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,27 +32,27 @@
             <element>cmdb_ci</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-18 04:37:13</sys_created_on>
-            <sys_id>098ac44fd04332107f444231882b0c93</sys_id>
+            <sys_created_on>2026-02-20 02:00:09</sys_created_on>
+            <sys_id>23b9f527b00b32107f44b4280d50d298</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">098ac44fd04332107f444231882b0c90</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-18 04:37:13</sys_updated_on>
+            <sys_updated_on>2026-02-20 02:00:09</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>active</element>
+            <element>assigned_to</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-18 04:37:13</sys_created_on>
-            <sys_id>058ac44fd04332107f444231882b0c94</sys_id>
+            <sys_created_on>2026-02-20 02:00:09</sys_created_on>
+            <sys_id>2bb9f527b00b32107f44b4280d50d298</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">098ac44fd04332107f444231882b0c90</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-18 04:37:13</sys_updated_on>
+            <sys_updated_on>2026-02-20 02:00:09</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -60,111 +60,111 @@
             <element>.split</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-18 04:37:13</sys_created_on>
-            <sys_id>8d8ac44fd04332107f444231882b0c93</sys_id>
+            <sys_created_on>2026-02-20 02:00:09</sys_created_on>
+            <sys_id>23b9f527b00b32107f44b4280d50d299</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">098ac44fd04332107f444231882b0c90</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-18 04:37:13</sys_updated_on>
+            <sys_updated_on>2026-02-20 02:00:09</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>priority</element>
+            <element>state</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-18 04:37:13</sys_created_on>
-            <sys_id>898ac44fd04332107f444231882b0c94</sys_id>
+            <sys_created_on>2026-02-20 02:00:09</sys_created_on>
+            <sys_id>2bb9f527b00b32107f44b4280d50d299</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">098ac44fd04332107f444231882b0c90</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-18 04:37:13</sys_updated_on>
+            <sys_updated_on>2026-02-20 02:00:09</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>state</element>
+            <element>start_date</element>
             <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-18 04:37:13</sys_created_on>
-            <sys_id>018ac44fd04332107f444231882b0c95</sys_id>
+            <sys_created_on>2026-02-20 02:00:09</sys_created_on>
+            <sys_id>23b9f527b00b32107f44b4280d50d29a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">098ac44fd04332107f444231882b0c90</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-18 04:37:13</sys_updated_on>
+            <sys_updated_on>2026-02-20 02:00:09</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>parent</element>
+            <element>end_date</element>
             <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-18 04:37:13</sys_created_on>
-            <sys_id>858ac44fd04332107f444231882b0c95</sys_id>
+            <sys_created_on>2026-02-20 02:00:09</sys_created_on>
+            <sys_id>2bb9f527b00b32107f44b4280d50d29a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">098ac44fd04332107f444231882b0c90</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-18 04:37:13</sys_updated_on>
+            <sys_updated_on>2026-02-20 02:00:09</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>.end_split</element>
+            <element>item_type</element>
             <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-18 04:37:13</sys_created_on>
-            <sys_id>0d8ac44fd04332107f444231882b0c95</sys_id>
+            <sys_created_on>2026-02-20 02:00:09</sys_created_on>
+            <sys_id>23b9f527b00b32107f44b4280d50d29b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">098ac44fd04332107f444231882b0c90</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-18 04:37:13</sys_updated_on>
+            <sys_updated_on>2026-02-20 02:00:09</sys_updated_on>
             <sys_user/>
-            <type>.end_split</type>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>short_description</element>
+            <element>location_to_be_used</element>
             <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-18 04:37:13</sys_created_on>
-            <sys_id>818ac44fd04332107f444231882b0c96</sys_id>
+            <sys_created_on>2026-02-20 02:00:09</sys_created_on>
+            <sys_id>2bb9f527b00b32107f44b4280d50d29b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">098ac44fd04332107f444231882b0c90</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-18 04:37:13</sys_updated_on>
+            <sys_updated_on>2026-02-20 02:00:09</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>description</element>
+            <element>depot</element>
             <position>10</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-18 04:37:13</sys_created_on>
-            <sys_id>098ac44fd04332107f444231882b0c96</sys_id>
+            <sys_created_on>2026-02-20 02:00:09</sys_created_on>
+            <sys_id>33b9f527b00b32107f44b4280d50d29c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">098ac44fd04332107f444231882b0c90</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-18 04:37:13</sys_updated_on>
+            <sys_updated_on>2026-02-20 02:00:09</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>work_notes</element>
+            <element>other</element>
             <position>11</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-18 04:37:13</sys_created_on>
-            <sys_id>8d8ac44fd04332107f444231882b0c96</sys_id>
+            <sys_created_on>2026-02-20 02:00:09</sys_created_on>
+            <sys_id>3bb9f527b00b32107f44b4280d50d29c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_cdltd_loaner_r_0_loaner_request" sys_domain="global" view="Default view">098ac44fd04332107f444231882b0c90</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-18 04:37:13</sys_updated_on>
+            <sys_updated_on>2026-02-20 02:00:09</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
